@@ -77,6 +77,7 @@ Modular Design: Separates the DataLoader (Data), DatasetConverter (Transformatio
 **Disclaimer: This project uses a synthetic dataset provided by Maastricht University for educational purposes. All "alien" subjects and attributes are fictional.**
 
 **Some results visualised:**
+
 <img width="600" height="371" alt="R^2  and RMSE" src="https://github.com/user-attachments/assets/3f9dab92-6173-4216-8a2b-7dac16581dc7" />
 <img width="600" height="371" alt="R^2 and RMSE" src="https://github.com/user-attachments/assets/937967b7-57af-4a5d-9536-ede8b5db40cb" />
 
